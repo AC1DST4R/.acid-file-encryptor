@@ -77,7 +77,7 @@ function downloadACID() {
 /* Decode */
 function decode() {
   const file = acidInput.files[0];
-  if (!file) return alert("Select a .acid file");
+  if (!file) return alert("Select an .acid file");
 
   decBar.style.width = "0%";
 
@@ -110,3 +110,4 @@ function decode() {
 
   reader.readAsText(file);
 }
+
