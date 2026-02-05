@@ -9,7 +9,7 @@
 <body>
 
 <div class="notice">
-  Remember to press <b>Encode</b> and <b>Decode</b> after uploading each file
+  Remember to press <b>Encrypt</b> and <b>Decrpt</b> after uploading each file respecfully
 </div>
 
 <div class="split">
@@ -17,15 +17,15 @@
   <!-- ENCODE -->
   <div class="panel encode">
     <div class="card">
-      <h1>Encode</h1>
-      <h2>File → ACID</h2>
+      <h1>Encypt</h1>
+      <h2>File → .acid</h2>
 
       <div id="dropEncode" class="drop">Drop file here</div>
       <input id="fileInput" type="file">
 
       <div class="progress"><div id="encBar" class="bar"></div></div>
 
-      <button onclick="encode()">Encode</button>
+      <button onclick="encode()">Encrypt</button>
       <button id="downloadBtn" disabled onclick="downloadACID()">Download .acid</button>
 
       <textarea id="encodedText" readonly placeholder="ACID output"></textarea>
@@ -37,7 +37,7 @@
   <!-- DECODE -->
   <div class="panel decode">
     <div class="card">
-      <h1>Decode</h1>
+      <h1>Decrypt</h1>
       <h2>.acid → File</h2>
 
       <div id="dropDecode" class="drop">Drop .acid here</div>
@@ -45,7 +45,7 @@
 
       <div class="progress"><div id="decBar" class="bar"></div></div>
 
-      <button onclick="decode()">Decode</button>
+      <button onclick="decode()">Decrypt</button>
 
       <textarea id="log" readonly placeholder="Status output"></textarea>
     </div>
@@ -56,3 +56,4 @@
 <script src="script.js"></script>
 </body>
 </html>
+
