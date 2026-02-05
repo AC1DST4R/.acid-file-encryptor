@@ -1,0 +1,122 @@
+:root {
+  --blue: #5aa8ff;
+  --orange: #ffb36a;
+  --white: #ffffff;
+  --dark: #0b0b0f;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: var(--dark);
+  color: var(--white);
+  height: 100vh;
+  overflow: hidden;
+}
+
+.notice {
+  text-align: center;
+  padding: 14px;
+  background: rgba(255,255,255,0.08);
+  font-weight: 600;
+}
+
+.split {
+  display: flex;
+  width: 100%;
+  height: calc(100% - 52px);
+}
+
+.panel {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+.card {
+  width: 100%;
+  max-width: 420px;
+  background: rgba(255,255,255,0.18);
+  border-radius: 18px;
+  padding: 28px;
+  box-shadow: 0 12px 40px rgba(0,0,0,0.25);
+}
+
+.encode {
+  background: linear-gradient(145deg,#72b8ff,#4b8ee8);
+}
+
+.decode {
+  background: linear-gradient(145deg,#ffcc94,#ff9f3a);
+}
+
+h1 { margin: 0; font-size: 28px; }
+h2 { margin: 10px 0 18px; font-size: 18px; }
+
+input, textarea, button {
+  width: 100%;
+  box-sizing: border-box;
+  border-radius: 12px;
+  border: none;
+  padding: 12px;
+  font-size: 14px;
+  outline: none;
+}
+
+textarea {
+  height: 180px;
+  font-family: monospace;
+  resize: none;
+  background: rgba(255,255,255,0.9);
+  color: #111;
+  margin-top: 18px;
+  cursor: default;
+}
+
+button {
+  margin-top: 10px;
+  background: var(--white);
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(0,0,0,.18);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+button:hover {
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 14px 28px rgba(0,0,0,.3);
+}
+
+.divider {
+  width: 2px;
+  background: rgba(255,255,255,.3);
+}
+
+.drop {
+  border: 2px dashed rgba(255,255,255,.6);
+  padding: 14px;
+  border-radius: 12px;
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+.drop.drag {
+  background: rgba(255,255,255,.2);
+}
+
+.progress {
+  height: 10px;
+  background: rgba(255,255,255,.3);
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 10px 0;
+}
+
+.bar {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg,#fff,#cfe3ff);
+  transition: width .25s ease;
+}

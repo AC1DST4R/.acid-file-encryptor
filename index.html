@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ACID Encoder / Decoder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="notice">
+  Remember to press <b>Encode</b> and <b>Decode</b> after uploading each file
+</div>
+
+<div class="split">
+
+  <!-- ENCODE -->
+  <div class="panel encode">
+    <div class="card">
+      <h1>Encode</h1>
+      <h2>File → ACID</h2>
+
+      <div id="dropEncode" class="drop">Drop file here</div>
+      <input id="fileInput" type="file">
+
+      <div class="progress"><div id="encBar" class="bar"></div></div>
+
+      <button onclick="encode()">Encode</button>
+      <button id="downloadBtn" disabled onclick="downloadACID()">Download .acid</button>
+
+      <textarea id="encodedText" readonly placeholder="ACID output"></textarea>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- DECODE -->
+  <div class="panel decode">
+    <div class="card">
+      <h1>Decode</h1>
+      <h2>.acid → File</h2>
+
+      <div id="dropDecode" class="drop">Drop .acid here</div>
+      <input id="acidInput" type="file" accept=".acid">
+
+      <div class="progress"><div id="decBar" class="bar"></div></div>
+
+      <button onclick="decode()">Decode</button>
+
+      <textarea id="log" readonly placeholder="Status output"></textarea>
+    </div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
